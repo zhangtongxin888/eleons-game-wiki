@@ -1,0 +1,120 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 400,
+   "links": 10,
+   "tables": 1
+  },
+  {
+   "url": "/codes/",
+   "type": "codes",
+   "words": 306,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/beta-release/",
+   "type": "guide",
+   "words": 411,
+   "links": 9,
+   "tables": 1
+  },
+  {
+   "url": "/beginner-guide/",
+   "type": "guide",
+   "words": 359,
+   "links": 7,
+   "tables": 0
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 365,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 190,
+   "links": 7,
+   "tables": 0
+  },
+  {
+   "url": "/starters/",
+   "type": "guide",
+   "words": 519,
+   "links": 7,
+   "tables": 1
+  },
+  {
+   "url": "/eleons/",
+   "type": "hub",
+   "words": 609,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/type-chart/",
+   "type": "guide",
+   "words": 385,
+   "links": 7,
+   "tables": 1
+  },
+  {
+   "url": "/items-and-plates/",
+   "type": "guide",
+   "words": 375,
+   "links": 6,
+   "tables": 2
+  },
+  {
+   "url": "/co-op/",
+   "type": "guide",
+   "words": 326,
+   "links": 8,
+   "tables": 1
+  },
+  {
+   "url": "/quests/",
+   "type": "guide",
+   "words": 334,
+   "links": 8,
+   "tables": 1
+  },
+  {
+   "url": "/badges/",
+   "type": "hub",
+   "words": 255,
+   "links": 8,
+   "tables": 1
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 317,
+   "links": 9,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 225,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 182,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": [
+  "/badges/: 255 words (aim for 400 to 900)"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "fetched": "2026-12-19",
+  "place_id": 129703345493978,
+  "universe_id": 9959437563,
+  "name": "Eleons",
+  "name_clean": "Eleons",
+  "former_name": "Eleon Adventures",
+  "roblox_universe_name": "Eleon Adventures [⌛]",
+  "description": "Eleons (formerly Eleon Adventures) is a creature-collecting Roblox RPG by Eleon Co. Catch, train, and battle Eleons across handcrafted regions with 3-player co-op and no pay-to-win. Public Beta launches December 22, 2026 at 4:00 PM EST.",
+  "creator": "Eleon Co.",
+  "creator_type": "Group",
+  "status": "Pre-Beta (Public Beta opens December 22, 2026 at 4:00 PM EST)",
+  "updated": "2026-12-19",
+  "genre": "RPG",
+  "subgenre": "Creature Collector",
+  "sources": [
+    {
+      "url": "https://www.roblox.com/games/129703345493978/Eleon-Adventures",
+      "seen": "2026-12-19",
+      "status": "restricted_pre_beta"
+    },
+    {
+      "url": "https://forums.eleonsonline.com/t/gameplay-revamp/3500",
+      "seen": "2026-12-19",
+      "status": "ok"
+    }
+  ]
+}

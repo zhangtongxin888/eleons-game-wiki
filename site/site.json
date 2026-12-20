@@ -1,0 +1,112 @@
+{
+  "name": "Eleons Wiki",
+  "game": "Eleons",
+  "platform": "Roblox",
+  "base_url": "https://eleons-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-19",
+  "tagline": "Independent Roblox guide to Eleons (formerly Eleon Adventures) by Eleon Co.: December 22, 2026 Beta launch, starters, 63+ Eleons, capture Plates, 3-player co-op, quests, and code status.",
+  "theme": {
+    "preset": "frost",
+    "colors": {
+      "accent": "#2d8a68",
+      "accent_ink": "#ffffff",
+      "accent2": "#3b76a8",
+      "link": "#1f6f54"
+    },
+    "fonts": {
+      "display": "fraunces",
+      "body": "inter"
+    }
+  },
+  "logo": "assets/roblox/icon.png",
+  "hero": {
+    "image": "assets/roblox/thumb-1.png",
+    "image_alt": "Eleons Roblox creature-collecting RPG artwork",
+    "layout": "overlay",
+    "quote": "Catch, train, and battle creatures across handcrafted regions in Eleon Co.'s creature-collecting Roblox RPG—launching in Public Beta on December 22, 2026 at 4:00 PM EST with 3-player co-op and zero pay-to-win.",
+    "badges": [
+      {
+        "label": "Beta Launch",
+        "value": "Dec 22, 2026 · 4 PM EST"
+      },
+      {
+        "label": "Co-op",
+        "value": "3-Player Party"
+      },
+      {
+        "label": "Monetization",
+        "value": "No Pay-to-Win"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Codes Status",
+        "url": "/codes/"
+      },
+      {
+        "label": "Starter Eleons",
+        "url": "/starters/"
+      },
+      {
+        "label": "Beta Launch Guide",
+        "url": "/beta-release/"
+      },
+      {
+        "label": "Eleonpedia List",
+        "url": "/eleons/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "label": "Launch & Getting Started",
+      "blurb": "Code status, December 22, 2026 Beta launch schedule, Day One beginner roadmap, development timeline, and official links.",
+      "image": "assets/roblox/thumb-1.png"
+    },
+    {
+      "id": "creatures",
+      "label": "Eleons, Starters & Types",
+      "blurb": "Vinuki, Scoraptor, and Cascub starter breakdown, all 63 confirmed named Eleons in the Eleonpedia, Shiny rates, and the 17-type battle system.",
+      "image": "assets/roblox/thumb-2.png"
+    },
+    {
+      "id": "gameplay",
+      "label": "Items, Co-op & Quests",
+      "blurb": "All 6 capture Plate tiers, Boom-horn held item, 3-player co-op party play, and Main Story plus Hourly, Daily, and Weekly quests.",
+      "image": "assets/roblox/thumb-2.png"
+    },
+    {
+      "id": "reference",
+      "label": "Badges & FAQ",
+      "blurb": "Official Roblox Welcome to Eleons! badge details and answers to the most common pre-Beta and launch questions.",
+      "image": "assets/roblox/icon.png"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/codes/",
+      "/beta-release/",
+      "/starters/",
+      "/eleons/",
+      "/items-and-plates/",
+      "/beginner-guide/",
+      "/co-op/",
+      "/quests/",
+      "/type-chart/",
+      "/badges/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": [
+      "Roblox",
+      "Eleon Co."
+    ]
+  }
+}

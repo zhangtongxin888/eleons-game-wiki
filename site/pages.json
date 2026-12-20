@@ -1,0 +1,152 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "eleons",
+      "eleons wiki",
+      "eleon adventures roblox"
+    ]
+  },
+  {
+    "url": "/codes/",
+    "type": "codes",
+    "section": "start",
+    "nav": "Codes",
+    "query": [
+      "eleons codes",
+      "eleon adventures codes"
+    ]
+  },
+  {
+    "url": "/beta-release/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Beta Release",
+    "query": [
+      "eleons release date",
+      "eleons beta"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Beginner Guide",
+    "query": [
+      "eleons beginner guide",
+      "how to start eleons"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "start",
+    "nav": "Updates",
+    "query": [
+      "eleons update log",
+      "eleons roadmap"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "start",
+    "nav": "Official Links",
+    "query": [
+      "eleons discord",
+      "eleons roblox link"
+    ]
+  },
+  {
+    "url": "/starters/",
+    "type": "guide",
+    "section": "creatures",
+    "nav": "Starters",
+    "query": [
+      "eleons starters",
+      "vinuki scoraptor cascub"
+    ]
+  },
+  {
+    "url": "/eleons/",
+    "type": "hub",
+    "section": "creatures",
+    "nav": "Eleonpedia",
+    "query": [
+      "eleons list",
+      "eleonpedia"
+    ]
+  },
+  {
+    "url": "/type-chart/",
+    "type": "guide",
+    "section": "creatures",
+    "nav": "Type Chart",
+    "query": [
+      "eleons type chart",
+      "eleons 17 types"
+    ]
+  },
+  {
+    "url": "/items-and-plates/",
+    "type": "guide",
+    "section": "gameplay",
+    "nav": "Items & Plates",
+    "query": [
+      "eleons items",
+      "eleons plates",
+      "hexaplate"
+    ]
+  },
+  {
+    "url": "/co-op/",
+    "type": "guide",
+    "section": "gameplay",
+    "nav": "3-Player Co-op",
+    "query": [
+      "eleons co-op",
+      "eleons multiplayer"
+    ]
+  },
+  {
+    "url": "/quests/",
+    "type": "guide",
+    "section": "gameplay",
+    "nav": "Quests & Story",
+    "query": [
+      "eleons quests",
+      "eleons time guardian"
+    ]
+  },
+  {
+    "url": "/badges/",
+    "type": "hub",
+    "section": "reference",
+    "nav": "Badges",
+    "query": [
+      "eleons badges",
+      "welcome to eleons badge"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "reference",
+    "nav": "FAQ",
+    "query": [
+      "eleons faq",
+      "is eleons pay to win"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

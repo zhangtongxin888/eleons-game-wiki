@@ -1,0 +1,52 @@
+[
+  {
+    "category": "Codes",
+    "topic": "Active Codes & Free Rewards",
+    "url": "/codes/"
+  },
+  {
+    "category": "Launch",
+    "topic": "Beta Release Date & Post-Launch Roadmap",
+    "url": "/beta-release/"
+  },
+  {
+    "category": "Beginner",
+    "topic": "Day One Beginner Progression",
+    "url": "/beginner-guide/"
+  },
+  {
+    "category": "Starters",
+    "topic": "Starter Eleons (Vinuki, Scoraptor, Cascub)",
+    "url": "/starters/"
+  },
+  {
+    "category": "Creatures",
+    "topic": "Eleonpedia & All 63 Confirmed Eleons",
+    "url": "/eleons/"
+  },
+  {
+    "category": "Combat",
+    "topic": "17-Type Battle System & Matchups",
+    "url": "/type-chart/"
+  },
+  {
+    "category": "Items",
+    "topic": "Capture Plates & Held Items",
+    "url": "/items-and-plates/"
+  },
+  {
+    "category": "Multiplayer",
+    "topic": "3-Player Co-op Party Guide",
+    "url": "/co-op/"
+  },
+  {
+    "category": "Quests",
+    "topic": "Main Story, Side & Timed Quests",
+    "url": "/quests/"
+  },
+  {
+    "category": "Badges",
+    "topic": "Official Roblox Badges",
+    "url": "/badges/"
+  }
+]
