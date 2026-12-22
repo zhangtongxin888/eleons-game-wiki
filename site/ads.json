@@ -1,24 +1,24 @@
 {
-  "status": "pending",
-  "network": "adsterra",
-  "units": {
-    "popunder": {
-      "enabled": false,
-      "src": "",
-      "delay_ms": 0,
-      "daily_cap": 0
-    },
-    "social_bar": {
-      "enabled": false,
-      "src": "",
-      "delay_ms": 4000,
-      "daily_cap": 3
-    }
+ "status": "live",
+ "network": "adsterra",
+ "units": {
+  "popunder": {
+   "enabled": true,
+   "src": "https://abscloud.org/1/18c25682e35de63813af0a28542d9211",
+   "delay_ms": 0,
+   "daily_cap": 3
   },
-  "exclude_types": [
-    "legal",
-    "error",
-    "tool"
-  ],
-  "exclude_urls": []
+  "social_bar": {
+   "enabled": true,
+   "src": "https://bauval.org/14/0e5395c8a0bebe61639ce92eb4ed825b",
+   "delay_ms": 4000,
+   "daily_cap": 3
+  }
+ },
+ "exclude_types": [
+  "legal",
+  "error",
+  "tool"
+ ],
+ "exclude_urls": []
 }
